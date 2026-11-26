@@ -11,6 +11,7 @@ import androidx.fragment.app.Fragment
 import com.example.vania_3tie.HomeFragment.HomeFragment
 import com.example.vania_3tie.MessageFragment.MessageFragment
 import com.example.vania_3tie.MoreFragment.MoreFragment
+import com.example.vania_3tie.Note.NoteFragment
 import com.example.vania_3tie.databinding.ActivityBaseBinding
 
 class BaseActivity : AppCompatActivity() {
@@ -34,6 +35,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.message -> {
                     replaceFragment(MessageFragment())
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
                 R.id.more -> {

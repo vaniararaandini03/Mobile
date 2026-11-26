@@ -71,6 +71,11 @@
             android:name=".MessageFragment.tutorial.TutorialMessageActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".Note.NoteFormActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Vania3tie"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
