@@ -27,6 +27,7 @@
         app:subtitleTextColor="@android:color/white"
         app:titleTextColor="@android:color/white"
         app:layout_scrollFlags="scroll|enterAlways"/>
+
     <TextView
         android:id="@+id/textView3"
         android:layout_width="wrap_content"
@@ -83,6 +84,13 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:text="Pertemuan 11"
+            app:layout_columnWeight="1" />
+
+        <Button
+            android:id="@+id/btnToFourteenth"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Pertemuan 14"
             app:layout_columnWeight="1" />
 
         <Button

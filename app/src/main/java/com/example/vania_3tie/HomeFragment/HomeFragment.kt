@@ -18,6 +18,7 @@ import com.example.vania_3tie.AuthActivity
 import com.example.vania_3tie.HomeFragment.data.api.CatFactApiClient
 import com.example.vania_3tie.HomeFragment.data.api.PhotoApiClient
 import com.example.vania_3tie.HomeFragment.pertemuan11.EleventhActivity
+import com.example.vania_3tie.HomeFragment.pertemuan14.FourteenthActivity
 import com.example.vania_3tie.HomeFragment.pertemuan4.FourthActivity
 import com.example.vania_3tie.HomeFragment.pertemuan5.FifthActivity
 import com.example.vania_3tie.HomeFragment.pertemuan7.SevenActivity
@@ -73,6 +74,11 @@ class HomeFragment : Fragment() {
 
         binding.btnToEleventh.setOnClickListener {
             val intent = Intent(requireContext(), EleventhActivity::class.java)
+            startActivity(intent)
+        }
+
+        binding.btnToFourteenth.setOnClickListener {
+            val intent = Intent(requireContext(), FourteenthActivity::class.java)
             startActivity(intent)
         }
 
